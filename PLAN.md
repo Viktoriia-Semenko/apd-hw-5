@@ -19,16 +19,16 @@ For the optional bonus, I will calculate the checkout total using an injected `D
 
 - [x] Create and clone the repository, verify the Xcode environment, and run the starter tests.
 - [x] Configure module dependencies and verify the package manifest and build.
-- [ ] Implement cart operations, validation, insertion order, and overflow handling.
-- [ ] Add unit tests for cart operations and edge cases.
-- [ ] Implement local and remote catalogue sources.
-- [ ] Add tests for JSON decoding, fetch invocation, and error propagation.
-- [ ] Implement catalogue state management and cart coordination in `Shop`.
-- [ ] Add tests for state transitions, injected sources, and cart preservation.
-- [ ] Implement and test the optional discount strategy after the base requirements are complete.
-- [ ] Run local verification and explore `ShopDemo` on macOS.
-- [ ] Review GitHub Actions, the final Git diff, and submission evidence.
-- [ ] Complete `AGENT_WORKLOG.md` with actual AI assistance, reviewed recommendations, decisions, and verification evidence.
+- [x] Implement cart operations, validation, insertion order, and overflow handling.
+- [x] Add unit tests for cart operations and edge cases.
+- [x] Implement local and remote catalogue sources.
+- [x] Add tests for JSON decoding, fetch invocation, and error propagation.
+- [x] Implement catalogue state management and cart coordination in `Shop`.
+- [x] Add tests for state transitions, injected sources, and cart preservation.
+- [x] Implement and test the optional discount strategy after the base requirements are complete.
+- [x] Run local verification and explore `ShopDemo` on macOS.
+- [x] Review GitHub Actions, the final Git diff, and submission evidence.
+- [x] Complete `AGENT_WORKLOG.md` with actual AI assistance, reviewed recommendations, decisions, and verification evidence.
 
 ## Verification Plan
 

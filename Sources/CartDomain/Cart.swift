@@ -124,5 +124,10 @@ public func checkoutTotal(
     cart: Cart,
     strategy: any DiscountStrategy
 ) throws -> Int {
-    0
+    let subtotal = try cart.subtotalCents()
+    let discount = strategy.discountCents(for: subtotal)
+    guard discount >= 0, discount <= subtotal else {
+        throw CheckoutError.invalidDiscount
+    }
+    return subtotal - discount
 }
